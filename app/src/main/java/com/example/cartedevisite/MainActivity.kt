@@ -80,8 +80,8 @@ fun BusinessCardScreen() {
             title = "Dev Mobile"
         )
         ContactSection(
-            phone = "05 06 37 62 77",
-            email = "BONIFACEEMOLO50@GMAIL.COM",
+            phone = "05 09 37 33 77",
+            email = "kevinngoran@gmail.com",
             socialAddress = "TEECHME.FR"
         )
     }
